@@ -1,2 +1,24 @@
-# AAAAA
-# bbbbb
+h1. 体育APP接口文档 
+
+h3. BaseUrl：192.168.68.56
+
+h3. 登录
+
+|标题|登录|
+|Key|login|
+|请求方式|Get|
+|是否需要登录|no|
+
+* 请求参数
+
+|_.参数    |_.类型|_.不为空|_.默认值|_.说明|_.额外|
+|username|str|1    ||用户名／手机号||
+|password|str|1     ||密码|md5加密过|
+
+* 服务返回
+
+|_.名字|_.类型|_.不为空|_.默认值|_.说明|_.额外|
+|uid|string|1||用户id||
+|token|string|1||token||
+
+"登录链接":http://www.baidu.com
